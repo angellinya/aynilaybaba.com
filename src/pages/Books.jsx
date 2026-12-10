@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import Seo from '../components/Seo'
 import NewsletterForm from '../components/NewsletterForm'
 import { Eyebrow } from '../components/ui'
-import bookCover from '../assets/images/Anica1.png'
+import bookCover from '../assets/images/Anica1.webp'
 import anicaVideo from '../assets/videos/anicamainvideo.mp4'
 
 const tropes = [

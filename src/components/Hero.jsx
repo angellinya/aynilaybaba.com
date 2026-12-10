@@ -1,4 +1,4 @@
-import aynilPortrait from '../assets/images/aynilhero.png'
+import aynilPortrait from '../assets/images/aynilhero.webp'
 
 export default function Hero() {
   return (

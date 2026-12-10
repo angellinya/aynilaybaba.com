@@ -2,7 +2,7 @@ import Hero from '../components/Hero'
 import Seo from '../components/Seo'
 import { Button, Card, Eyebrow } from '../components/ui'
 import quoteBackground from '../assets/images/aynil3.jpg'
-import bookCover from '../assets/images/Anica1.png'
+import bookCover from '../assets/images/Anica1.webp'
 
 const credentials = [
   'Oxford',
