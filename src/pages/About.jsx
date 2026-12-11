@@ -1,6 +1,5 @@
 import Seo from '../components/Seo'
 import { Button, Eyebrow } from '../components/ui'
-import aynilPortrait from '../assets/images/aynilmain.webp'
 import aynilSecondary from '../assets/images/idefix2.webp'
 
 const credentials = [
@@ -43,6 +42,17 @@ const sections = [
   },
 ]
 
+function Kicker({ children, className = '' }) {
+  return (
+    <p
+      className={`flex items-center gap-4 text-xs font-medium uppercase tracking-[0.3em] text-terracotta ${className}`}
+    >
+      <span className="h-px w-10 bg-terracotta/50" />
+      {children}
+    </p>
+  )
+}
+
 export default function About() {
   return (
     <>
@@ -51,43 +61,37 @@ export default function About() {
         description="Aynil Aybaba is a psychologist, writer, and speaker based in Amsterdam, working across psychology, neuroscience, and a debut fantasy novel, The Rise of Chaos."
       />
 
-      <section className="px-6 pb-12 pt-32 text-center">
-        <h1 className="font-serif text-5xl font-semibold leading-tight text-ink sm:text-6xl md:text-7xl">
-          Aynil Aybaba
-        </h1>
-      </section>
+      <section className="px-4 pb-16 pt-32 sm:px-6">
+        <div className="mx-auto grid max-w-3xl gap-10 rounded-[2rem] bg-sand p-8 sm:p-12 lg:p-16">
+          <div className="space-y-5 text-ink/70">
+            <Kicker>About</Kicker>
+            <h1 className="pt-2 font-serif text-2xl text-ink">Hello there,</h1>
+            <p className="leading-relaxed">
+              I spend most of my week helping people figure out why they keep doing the thing that
+              isn't working. Then I go home and invent people who do the same thing, except with
+              magic and significantly higher stakes.
+            </p>
+            <p className="leading-relaxed">Both jobs run on the same instinct, if I'm honest.</p>
+            <p className="leading-relaxed">
+              I'm a psychologist, BSc (Hons) in Psychology, MSc in Applied Neuroscience from King's
+              College London, trained in ACT, CBT, and mindfulness, which mostly means I've spent
+              years learning that "just think positive" is not, in fact, a treatment plan. I was
+              also a national public speaking champion and world finalist, which explains a lot
+              about how I ended up on stages talking about the brain to rooms full of strangers. And
+              somewhere in the gaps, I wrote a YA fantasy novel. It's now in the revision stage,
+              which is mostly me arguing with my past self. More on that soon.
+            </p>
+            <p className="leading-relaxed">
+              Based in Amsterdam. Probably on a horse, or about to be, when I'm not doing any of the
+              above.
+            </p>
+            <p className="pt-4 font-serif text-2xl text-ink">— Aynil</p>
+          </div>
 
-      <div className="sm:px-6">
-        <div className="relative h-[65vh] min-h-[420px] w-full overflow-hidden sm:mx-auto sm:h-auto sm:max-w-5xl sm:aspect-[16/9] sm:rounded-[2rem] sm:border sm:border-ink/10 sm:shadow-xl">
-          <img src={aynilPortrait} alt="Aynil Aybaba" className="h-full w-full object-cover" />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/25 via-transparent to-transparent sm:hidden" />
+          <p className="border-t border-terracotta/20 pt-6 text-sm text-ink/50">
+            {credentials.join(' · ')}
+          </p>
         </div>
-      </div>
-
-      <section className="bg-cream px-6 py-20">
-        <div className="mx-auto max-w-xl space-y-5 text-ink/70">
-          <p className="leading-relaxed">
-            I spend most of my week helping people figure out why they keep doing the thing that
-            isn't working. Then I go home and invent people who do the same thing, except with magic
-            and significantly higher stakes.
-          </p>
-          <p className="leading-relaxed">Both jobs run on the same instinct, if I'm honest.</p>
-          <p className="leading-relaxed">
-            I'm a psychologist, BSc (Hons) in Psychology, MSc in Applied Neuroscience from King's
-            College London, trained in ACT, CBT, and mindfulness, which mostly means I've spent
-            years learning that "just think positive" is not, in fact, a treatment plan. I was also
-            a national public speaking champion and world finalist, which explains a lot about how I
-            ended up on stages talking about the brain to rooms full of strangers. And somewhere in
-            the gaps, I wrote a YA fantasy novel. It's now in the revision stage, which is mostly me
-            arguing with my past self. More on that soon.
-          </p>
-          <p className="leading-relaxed">
-            Based in Amsterdam. Probably on a horse, or about to be, when I'm not doing any of the
-            above.
-          </p>
-          <p className="pt-4 font-serif text-2xl italic text-ink">— Aynil</p>
-        </div>
-        <p className="mx-auto mt-10 max-w-xl text-sm text-ink/45">{credentials.join(' · ')}</p>
       </section>
 
       <div className="sm:mt-20 sm:px-6">
@@ -109,7 +113,7 @@ export default function About() {
       <div className="mx-auto max-w-3xl px-6 py-24">
         {sections.map((section, i) => (
           <div key={section.title} className={i > 0 ? 'mt-20 border-t border-ink/10 pt-20' : ''}>
-            <h2 className="mb-5 font-serif text-3xl font-semibold text-ink sm:text-4xl">
+            <h2 className="mb-5 font-serif text-2xl font-semibold text-ink sm:text-3xl">
               {section.title}
             </h2>
             <div className="space-y-4 leading-relaxed text-ink/65">

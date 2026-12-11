@@ -41,12 +41,7 @@ export default function Books() {
         description="The Rise of Chaos, a debut fantasy novel by Aynil Aybaba, in progress and targeting publication in 2027."
       />
       <section className="relative flex min-h-screen items-center overflow-hidden bg-ink py-24 text-cream">
-        <video
-          autoPlay
-          muted
-          playsInline
-          className="absolute inset-0 h-full w-full object-cover"
-        >
+        <video autoPlay muted playsInline className="absolute inset-0 h-full w-full object-cover">
           <source src={anicaVideo} type="video/mp4" />
         </video>
         <div className="pointer-events-none absolute inset-0">
@@ -57,7 +52,9 @@ export default function Books() {
         </div>
 
         <div className="relative mx-auto max-w-3xl px-6 text-center">
-          <div className={`transition-opacity duration-1000 ${visible ? 'opacity-100' : 'opacity-0'}`}>
+          <div
+            className={`transition-opacity duration-1000 ${visible ? 'opacity-100' : 'opacity-0'}`}
+          >
             <p className="font-serif text-xl leading-[1.8] tracking-wide text-cream drop-shadow-lg sm:text-2xl md:text-3xl">
               "When the raven from the green lands
               <br />
@@ -88,10 +85,9 @@ export default function Books() {
 
           <div className="mx-auto mt-14 max-w-2xl space-y-8 text-left">
             <p className="text-lg leading-[1.9] text-ink/70">
-              Heir to the Nahlei Tribe and confined within the walls of a sacred temple, she's
-              spent her life under the watchful eyes of those who claim to know what's best for
-              her. Unfortunately for them, Anica has never been particularly good at following
-              orders.
+              Heir to the Nahlei Tribe and confined within the walls of a sacred temple, she's spent
+              her life under the watchful eyes of those who claim to know what's best for her.
+              Unfortunately for them, Anica has never been particularly good at following orders.
             </p>
             <p className="text-lg leading-[1.9] text-ink/70">
               Together with three girls she calls her sisters, she forms the Sisters of Raven, a
@@ -99,9 +95,9 @@ export default function Books() {
               stolen from their people.
             </p>
             <p className="text-lg leading-[1.9] text-ink/70">
-              But when a mysterious sickness begins to spread, their adventures take an
-              unexpected turn, forcing Anica to question everything she thought she knew about
-              herself and the world she calls home.
+              But when a mysterious sickness begins to spread, their adventures take an unexpected
+              turn, forcing Anica to question everything she thought she knew about herself and the
+              world she calls home.
             </p>
           </div>
 
@@ -136,7 +132,9 @@ export default function Books() {
             <ul className="mt-10 divide-y divide-ink/10 border-t border-ink/10">
               {tropes.map((trope, i) => (
                 <li key={trope} className="flex items-center gap-4 py-4">
-                  <span className={`h-2 w-2 flex-none rotate-45 ${tropeAccents[i % tropeAccents.length]}`} />
+                  <span
+                    className={`h-2 w-2 flex-none rotate-45 ${tropeAccents[i % tropeAccents.length]}`}
+                  />
                   <span className="text-lg leading-snug text-ink sm:text-xl">{trope}</span>
                 </li>
               ))}

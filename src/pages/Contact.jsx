@@ -61,8 +61,7 @@ export default function Contact() {
           Let's start a conversation.
         </h1>
         <p className="mt-4 text-lg text-ink/60">
-          Sessions, speaking, writing, research, or a partnership idea, I'd love to hear from
-          you.
+          Sessions, speaking, writing, research, or a partnership idea, I'd love to hear from you.
         </p>
       </div>
 
@@ -137,8 +136,8 @@ export default function Contact() {
             Send Message
           </Button>
           <p className="text-xs text-ink/40">
-            This opens your email client with the message pre-filled; nothing is sent without
-            your confirmation.
+            This opens your email client with the message pre-filled; nothing is sent without your
+            confirmation.
           </p>
         </form>
 

@@ -28,7 +28,8 @@ const services = [
     ],
     noteTitle: 'How it works',
     note: "We begin with an initial consultation to understand your goals, explore what you're looking for, and confirm whether this approach is a good fit for you. From there, we develop a tailored direction for our work together, with sessions available online or in person.",
-    badge: 'bg-gradient-to-br from-sienna via-sienna/90 to-clay text-cream shadow-lg shadow-sienna/30',
+    badge:
+      'bg-gradient-to-br from-sienna via-sienna/90 to-clay text-cream shadow-lg shadow-sienna/30',
     glowA: 'bg-sienna/15',
     glowB: 'bg-clay/20',
     ring: 'group-hover:border-sienna/30',
@@ -50,7 +51,8 @@ const services = [
       'Building healthier, more intentional ways of living and working',
     ],
     closing: true,
-    badge: 'bg-gradient-to-br from-lagoon via-lagoon/90 to-plum text-cream shadow-lg shadow-lagoon/30',
+    badge:
+      'bg-gradient-to-br from-lagoon via-lagoon/90 to-plum text-cream shadow-lg shadow-lagoon/30',
     glowA: 'bg-lagoon/15',
     glowB: 'bg-plum/15',
     ring: 'group-hover:border-lagoon/30',
@@ -114,10 +116,16 @@ export default function Psychology() {
               key={service.title}
               className="group relative overflow-hidden rounded-[2.5rem] border border-ink/10 bg-white/60 p-10 shadow-sm backdrop-blur-sm transition-all hover:shadow-2xl hover:shadow-ink/5 sm:p-14"
             >
-              <div className={`pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full blur-[100px] ${service.glowA}`} />
-              <div className={`pointer-events-none absolute -bottom-24 -left-10 h-64 w-64 rounded-full blur-[110px] ${service.glowB}`} />
+              <div
+                className={`pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full blur-[100px] ${service.glowA}`}
+              />
+              <div
+                className={`pointer-events-none absolute -bottom-24 -left-10 h-64 w-64 rounded-full blur-[110px] ${service.glowB}`}
+              />
 
-              <div className={`absolute inset-0 rounded-[2.5rem] border-2 border-transparent transition-colors ${service.ring}`} />
+              <div
+                className={`absolute inset-0 rounded-[2.5rem] border-2 border-transparent transition-colors ${service.ring}`}
+              />
 
               <div className="relative grid gap-8 lg:grid-cols-[5rem_1fr] lg:gap-14">
                 <span
@@ -144,7 +152,10 @@ export default function Psychology() {
                     <Eyebrow className="mb-4 text-xs">{service.listTitle}</Eyebrow>
                     <ul className="grid gap-3 sm:grid-cols-2">
                       {service.listItems.map((item, idx) => (
-                        <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-ink/70">
+                        <li
+                          key={item}
+                          className="flex items-start gap-3 text-sm leading-relaxed text-ink/70"
+                        >
                           <span
                             className={`mt-0.5 flex h-5 w-5 flex-none items-center justify-center rounded-full text-[10px] ${service.dots[idx % 2]}`}
                           >
@@ -158,7 +169,9 @@ export default function Psychology() {
 
                   {service.note && (
                     <div className={`mt-10 rounded-2xl border p-6 ${service.note_border}`}>
-                      <h3 className="mb-2 font-serif text-lg font-semibold text-ink">{service.noteTitle}</h3>
+                      <h3 className="mb-2 font-serif text-lg font-semibold text-ink">
+                        {service.noteTitle}
+                      </h3>
                       <p className="text-sm leading-relaxed text-ink/65">{service.note}</p>
                     </div>
                   )}
@@ -167,7 +180,10 @@ export default function Psychology() {
                     <p className="mt-10 text-sm leading-relaxed text-ink/55">
                       Available as one-off talks or multi-session workshops. For conferences and
                       larger engagements, see{' '}
-                      <Link to="/speaking" className="text-ink underline decoration-ink/20 underline-offset-4 hover:decoration-ink/60">
+                      <Link
+                        to="/speaking"
+                        className="text-ink underline decoration-ink/20 underline-offset-4 hover:decoration-ink/60"
+                      >
                         Speaking
                       </Link>
                       .

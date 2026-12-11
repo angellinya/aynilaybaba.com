@@ -118,7 +118,11 @@ export default function Speaking() {
             Tell me a little about your audience and what you're looking for, and I'll get back to
             you.
           </p>
-          <Button href="mailto:ps.aynilaybaba@gmail.com?subject=Speaking%20Enquiry" variant="primary" className="mt-6">
+          <Button
+            href="mailto:ps.aynilaybaba@gmail.com?subject=Speaking%20Enquiry"
+            variant="primary"
+            className="mt-6"
+          >
             Enquire About Speaking
           </Button>
         </div>
