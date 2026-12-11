@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import Seo from '../components/Seo'
-import { Button, Eyebrow } from '../components/ui'
+import ClosingCta from '../components/ClosingCta'
+import { Eyebrow } from '../components/ui'
 
 const credentials = [
   'Oxford',
@@ -67,11 +68,11 @@ export default function Psychology() {
         title="Psychology & Wellbeing | Aynil Aybaba"
         description="Psychology-informed wellbeing sessions, talks, and workshops grounded in evidence-based approaches like ACT, CBT, and mindfulness."
       />
-      <section className="relative overflow-hidden px-6 pb-24 pt-32">
+      <section className="relative overflow-hidden px-6 pb-28 pt-36 sm:pb-32">
         <div className="pointer-events-none absolute inset-0">
-          <div className="absolute -left-32 top-0 h-96 w-96 rounded-full bg-plum/10 blur-[130px]" />
-          <div className="absolute -right-24 top-20 h-80 w-80 rounded-full bg-clay/15 blur-[120px]" />
-          <div className="absolute bottom-0 left-1/3 h-72 w-72 rounded-full bg-sage/10 blur-[120px]" />
+          <div className="absolute -left-32 top-0 h-96 w-96 rounded-full bg-lavender/25 blur-[130px]" />
+          <div className="absolute -right-24 top-20 h-80 w-80 rounded-full bg-butter/40 blur-[120px]" />
+          <div className="absolute bottom-0 left-1/3 h-72 w-72 rounded-full bg-sky/20 blur-[120px]" />
         </div>
 
         <div className="relative mx-auto max-w-6xl">
@@ -79,42 +80,42 @@ export default function Psychology() {
             <span className="h-px w-10 bg-clay" />
             <Eyebrow>Psychology & Wellbeing</Eyebrow>
           </div>
-          <h1 className="max-w-2xl font-serif text-5xl font-semibold leading-[1.05] text-ink sm:text-6xl">
+          <h1 className="max-w-2xl font-serif text-4xl font-medium leading-tight text-ink sm:text-5xl">
             Thoughtful guidance for a more intentional life.
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink/60">
+          <p className="mt-8 max-w-xl text-lg leading-relaxed text-ink/60">
             Psychology-informed wellbeing sessions and audience talks, grounded in evidence and
             shaped around what you actually need.
           </p>
         </div>
       </section>
 
-      <section className="border-y border-ink/10 bg-white/40 py-8">
+      <section className="border-y border-clay/20 py-6">
         <div className="mx-auto max-w-6xl px-6">
-          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-3 text-center">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-center">
             {credentials.map((item, i) => (
-              <span key={item} className="flex items-center gap-3">
-                <span className="font-serif text-sm uppercase tracking-[0.15em] text-ink/50">
-                  {item}
-                </span>
-                {i < credentials.length - 1 && <span className="text-clay/40">•</span>}
+              <span key={item} className="flex items-center gap-6">
+                <span className="text-sm tracking-wide text-ink/65">{item}</span>
+                {i < credentials.length - 1 && (
+                  <span className="h-1 w-1 rounded-full bg-clay/60" aria-hidden="true" />
+                )}
               </span>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="relative overflow-hidden px-6 pb-32 pt-24">
+      <section className="relative overflow-hidden px-6 pb-8 pt-28">
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute left-1/4 top-1/4 h-[28rem] w-[28rem] rounded-full bg-sienna/10 blur-[150px]" />
           <div className="absolute bottom-0 right-1/4 h-96 w-96 rounded-full bg-lagoon/10 blur-[150px]" />
         </div>
 
-        <div className="relative mx-auto max-w-6xl space-y-14">
+        <div className="relative mx-auto max-w-6xl space-y-16">
           {services.map((service, i) => (
             <article
               key={service.title}
-              className="group relative overflow-hidden rounded-[2.5rem] border border-ink/10 bg-white/60 p-10 shadow-sm backdrop-blur-sm transition-all hover:shadow-2xl hover:shadow-ink/5 sm:p-14"
+              className="group relative overflow-hidden rounded-[2.5rem] border border-clay/15 bg-shell/80 p-10 backdrop-blur-sm transition-all hover:shadow-xl hover:shadow-ink/5 sm:p-16"
             >
               <div
                 className={`pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full blur-[100px] ${service.glowA}`}
@@ -135,10 +136,10 @@ export default function Psychology() {
                 </span>
 
                 <div className="max-w-3xl">
-                  <h2 className="mb-3 font-serif text-3xl font-semibold text-ink sm:text-4xl">
+                  <h2 className="mb-4 font-serif text-3xl font-medium text-ink sm:text-4xl">
                     {service.title}
                   </h2>
-                  <p className="font-serif text-xl leading-snug text-ink/80">{service.lead}</p>
+                  <p className="text-lg leading-relaxed text-ink/80">{service.lead}</p>
 
                   <div className="mt-6 space-y-4">
                     {service.paragraphs.map((paragraph) => (
@@ -169,7 +170,7 @@ export default function Psychology() {
 
                   {service.note && (
                     <div className={`mt-10 rounded-2xl border p-6 ${service.note_border}`}>
-                      <h3 className="mb-2 font-serif text-lg font-semibold text-ink">
+                      <h3 className="mb-2 font-serif text-lg font-medium text-ink">
                         {service.noteTitle}
                       </h3>
                       <p className="text-sm leading-relaxed text-ink/65">{service.note}</p>
@@ -196,19 +197,11 @@ export default function Psychology() {
         </div>
       </section>
 
-      <section className="border-t border-ink/10 bg-white/40 py-20">
-        <div className="mx-auto max-w-6xl px-6 text-center">
-          <h2 className="font-serif text-2xl font-semibold text-ink sm:text-3xl">
-            Not sure which is right for you?
-          </h2>
-          <p className="mx-auto mt-3 max-w-md text-ink/60">
-            Let's talk about what you're looking for and find a good fit.
-          </p>
-          <Button to="/contact" variant="primary" className="mt-6">
-            Get in Touch
-          </Button>
-        </div>
-      </section>
+      <ClosingCta
+        title="Not sure which is right for you?"
+        text="Let's talk about what you're looking for and find a good fit."
+        action={{ to: '/contact', label: 'Get in Touch' }}
+      />
     </>
   )
 }

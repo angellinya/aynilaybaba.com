@@ -1,5 +1,6 @@
 import Hero from '../components/Hero'
 import Seo from '../components/Seo'
+import ClosingCta from '../components/ClosingCta'
 import { Button, Card, Eyebrow } from '../components/ui'
 import quoteBackground from '../assets/images/aynil3.jpg'
 import bookCover from '../assets/images/Anica1.webp'
@@ -165,7 +166,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="flex min-h-screen items-center py-28">
+      <section className="pb-4 pt-28">
         <div className="mx-auto max-w-6xl px-6">
           <div className="mb-14 max-w-xl">
             <Eyebrow className="mb-3">More to Explore</Eyebrow>
@@ -199,24 +200,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="border-t border-ink/10 bg-white/40 py-24">
-        <div className="mx-auto max-w-3xl px-6 text-center">
-          <h2 className="font-serif text-4xl font-semibold text-ink sm:text-5xl">
-            Ready to start?
-          </h2>
-          <p className="mx-auto mt-4 max-w-md text-lg text-ink/60">
-            Whether you're looking for support or your next read, let's talk.
-          </p>
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <Button to="/contact" variant="primary">
-              Get in Touch
-            </Button>
-            <Button to="/books" variant="outline">
-              Read the Novel
-            </Button>
-          </div>
-        </div>
-      </section>
+      <ClosingCta
+        title="Ready to start?"
+        text="Whether you're looking for support or your next read, let's talk."
+        action={{ to: '/contact', label: 'Get in Touch' }}
+        secondary={{ to: '/books', label: 'Read the Novel' }}
+      />
     </>
   )
 }

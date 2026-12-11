@@ -8,7 +8,8 @@
   --color-cream: #faf7f2;
   --color-clay: #b29b86;
   --color-sage: #8c9686;
-  --color-sand: #efe6da;
+  --color-sand: #f9ede2;
+  --color-shell: #fbf7f3;
   --color-plum: #6c8599;
   --color-amber: #b8864b;
   --color-terracotta: #9c5b43;
@@ -17,6 +18,10 @@
   --color-mauve: #806b94;
   --color-sienna: #c58971;
   --color-lagoon: #71adc5;
+  --color-ember: #c27544;
+  --color-lavender: #b5b1d8;
+  --color-sky: #abb7f2;
+  --color-butter: #f2e6ab;
 }
 
 @utility bg-radial-fade {

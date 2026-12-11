@@ -1,5 +1,5 @@
 import Seo from '../components/Seo'
-import { Button, Eyebrow } from '../components/ui'
+import ClosingCta from '../components/ClosingCta'
 import aynilSecondary from '../assets/images/idefix2.webp'
 
 const credentials = [
@@ -61,7 +61,7 @@ export default function About() {
         description="Aynil Aybaba is a psychologist, writer, and speaker based in Amsterdam, working across psychology, neuroscience, and a debut fantasy novel, The Rise of Chaos."
       />
 
-      <section className="px-4 pb-16 pt-32 sm:px-6">
+      <section className="px-4 pb-20 pt-36 sm:px-6">
         <div className="mx-auto grid max-w-3xl gap-10 rounded-[2rem] bg-sand p-8 sm:p-12 lg:p-16">
           <div className="space-y-5 text-ink/70">
             <Kicker>About</Kicker>
@@ -94,8 +94,8 @@ export default function About() {
         </div>
       </section>
 
-      <div className="sm:mt-20 sm:px-6">
-        <div className="relative h-[55vh] min-h-[380px] w-full overflow-hidden sm:mx-auto sm:h-auto sm:max-w-5xl sm:aspect-[16/9] sm:rounded-[2rem] sm:border sm:border-ink/10 sm:shadow-xl">
+      <div className="sm:px-6">
+        <div className="relative h-[55vh] min-h-[380px] w-full overflow-hidden sm:mx-auto sm:h-auto sm:max-w-5xl sm:aspect-[16/9] sm:rounded-[2rem]">
           <img
             src={aynilSecondary}
             alt="Aynil Aybaba"
@@ -103,17 +103,17 @@ export default function About() {
           />
           <div className="pointer-events-none absolute inset-0 bg-ink/10" />
           <div className="absolute inset-0 flex items-start justify-start px-6 pt-6 sm:px-16 sm:pt-16">
-            <blockquote className="max-w-xs rounded-2xl bg-cream/95 p-6 font-serif text-xl leading-snug text-ink shadow-2xl backdrop-blur-sm sm:max-w-sm sm:p-8 sm:text-2xl">
+            <blockquote className="max-w-xs rounded-[1.5rem] bg-shell/95 p-6 font-serif text-xl leading-snug text-ink shadow-lg shadow-ink/5 backdrop-blur-sm sm:max-w-sm sm:p-8 sm:text-2xl">
               "Turns out most growth looks suspiciously like standing still and refusing to bolt."
             </blockquote>
           </div>
         </div>
       </div>
 
-      <div className="mx-auto max-w-3xl px-6 py-24">
+      <div className="mx-auto max-w-3xl px-6 py-28 sm:py-32">
         {sections.map((section, i) => (
-          <div key={section.title} className={i > 0 ? 'mt-20 border-t border-ink/10 pt-20' : ''}>
-            <h2 className="mb-5 font-serif text-2xl font-semibold text-ink sm:text-3xl">
+          <div key={section.title} className={i > 0 ? 'mt-24 border-t border-clay/25 pt-24' : ''}>
+            <h2 className="mb-6 font-serif text-2xl font-medium text-ink sm:text-3xl">
               {section.title}
             </h2>
             <div className="space-y-4 leading-relaxed text-ink/65">
@@ -125,20 +125,11 @@ export default function About() {
         ))}
       </div>
 
-      <section className="border-t border-ink/10 bg-white/40 px-6 py-20 text-center">
-        <div className="mx-auto max-w-xl">
-          <Eyebrow className="mb-3">Let's Talk</Eyebrow>
-          <h2 className="font-serif text-2xl font-semibold text-ink sm:text-3xl">Say hello.</h2>
-          <p className="mx-auto mt-4 max-w-md text-ink/65">
-            If any of this is interesting to you, a session, a talk, the book, or just a good
-            conversation, get in touch. I reply to most things, usually with more enthusiasm than
-            the message warranted.
-          </p>
-          <Button to="/contact" variant="primary" className="mt-8">
-            Get in Touch
-          </Button>
-        </div>
-      </section>
+      <ClosingCta
+        title="Say hello."
+        text="If any of this is interesting to you, a session, a talk, the book, or just a good conversation, get in touch. I reply to most things, usually with more enthusiasm than the message warranted."
+        action={{ to: '/contact', label: 'Get in Touch' }}
+      />
     </>
   )
 }
