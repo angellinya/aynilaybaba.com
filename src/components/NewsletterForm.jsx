@@ -3,8 +3,7 @@ import { useEffect } from 'react'
 const FORM_ACTION = 'https://app.kit.com/forms/10137539/subscriptions'
 const FORM_UID = '432559da3d'
 
-const successMessage =
-  'Success! Now check your email to confirm your subscription.'
+const successMessage = 'Success! Now check your email to confirm your subscription.'
 
 export default function NewsletterForm({ className = '' }) {
   useEffect(() => {
@@ -41,11 +40,7 @@ export default function NewsletterForm({ className = '' }) {
         data-element="errors"
         data-group="alert"
       />
-      <div
-        data-element="fields"
-        data-stacked="false"
-        className="flex flex-col gap-3 sm:flex-row"
-      >
+      <div data-element="fields" data-stacked="false" className="flex flex-col gap-3 sm:flex-row">
         <input
           className="formkit-input w-full rounded-xl border border-ink/15 bg-white/60 px-4 py-3 text-ink placeholder:text-ink/35 focus:outline-none focus:ring-2 focus:ring-clay/40"
           name="email_address"
@@ -57,7 +52,7 @@ export default function NewsletterForm({ className = '' }) {
         <button
           data-element="submit"
           type="submit"
-          className="formkit-submit inline-block flex-none rounded-full bg-amber px-7 py-3 text-sm font-medium text-cream transition-transform hover:-translate-y-0.5 hover:shadow-lg hover:shadow-amber/30"
+          className="formkit-submit inline-block flex-none rounded-full bg-terracotta px-7 py-3 text-sm font-medium text-cream transition hover:-translate-y-0.5 hover:bg-terracotta-deep hover:shadow-lg hover:shadow-terracotta/30"
         >
           <span>Sign Up</span>
         </button>

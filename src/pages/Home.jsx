@@ -17,17 +17,17 @@ const services = [
     title: 'Wellbeing Sessions',
     description:
       'One-on-one, psychology-informed sessions to help you understand yourself, move through life transitions with clarity, and build a life that actually feels like yours.',
-    badge: 'bg-clay text-cream shadow-md shadow-clay/30',
-    link: 'text-clay',
-    accent: 'border-t-clay',
+    badge: 'bg-sienna text-cream shadow-md shadow-sienna/30',
+    link: 'text-sienna',
+    accent: 'border-t-sienna',
   },
   {
     title: 'Talks & Workshops',
     description:
       'Research-backed talks and workshops that make psychology genuinely useful, for your team, your school, or your community.',
-    badge: 'bg-sage text-cream shadow-md shadow-sage/30',
-    link: 'text-sage',
-    accent: 'border-t-sage',
+    badge: 'bg-lagoon text-cream shadow-md shadow-lagoon/30',
+    link: 'text-lagoon',
+    accent: 'border-t-lagoon',
   },
 ]
 
@@ -36,11 +36,20 @@ const explore = [
     title: 'Speaking & Collaborations',
     description: 'Talks, workshops, and partnerships on psychology, neuroscience, and wellbeing.',
     to: '/speaking',
+    badge: 'bg-burnt text-cream shadow-md shadow-burnt/30',
+    link: 'text-burnt',
+    hover: 'group-hover:text-burnt',
+    accent: 'border-t-burnt',
   },
   {
     title: 'Research & Interests',
-    description: 'Exploratory work in human–AI interaction, VR, and emotionally adaptive technology.',
+    description:
+      'Exploratory work in human–AI interaction, VR, and emotionally adaptive technology.',
     to: '/about',
+    badge: 'bg-mauve text-cream shadow-md shadow-mauve/30',
+    link: 'text-mauve',
+    hover: 'group-hover:text-mauve',
+    accent: 'border-t-mauve',
   },
 ]
 
@@ -54,17 +63,13 @@ export default function Home() {
       <Hero />
 
       <section className="relative flex min-h-screen items-center overflow-hidden">
-        <img
-          src={quoteBackground}
-          alt=""
-          className="absolute inset-0 h-full w-full object-cover"
-        />
+        <img src={quoteBackground} alt="" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-ink/55" />
         <div className="animate-fade-up relative mx-auto max-w-3xl px-6 text-center">
           <p className="-mt-6 font-serif text-4xl leading-snug text-cream sm:text-5xl md:text-6xl">
             “What makes a life feel like your own?”
           </p>
-          <p className="mt-8 text-base font-medium uppercase tracking-[0.2em] text-clay sm:text-lg">
+          <p className="mt-8 text-base font-medium uppercase tracking-[0.2em] text-[#dccbb9] sm:text-lg">
             Aynil Aybaba
           </p>
         </div>
@@ -96,7 +101,11 @@ export default function Home() {
 
           <div className="grid gap-8 md:grid-cols-2">
             {services.map((service, i) => (
-              <Card key={service.title} to="/psychology" className={`border-t-4 p-10 ${service.accent}`}>
+              <Card
+                key={service.title}
+                to="/psychology"
+                className={`border-t-4 p-10 ${service.accent}`}
+              >
                 <span
                   className={`mb-8 flex h-14 w-14 items-center justify-center rounded-full font-serif text-xl ${service.badge}`}
                 >
@@ -167,15 +176,21 @@ export default function Home() {
 
           <div className="grid gap-8 md:grid-cols-2">
             {explore.map((item, i) => (
-              <Card key={item.title} to={item.to} className="p-10">
-                <span className="mb-8 flex h-14 w-14 items-center justify-center rounded-full bg-ink/5 font-serif text-xl text-ink/60">
+              <Card key={item.title} to={item.to} className={`border-t-4 p-10 ${item.accent}`}>
+                <span
+                  className={`mb-8 flex h-14 w-14 items-center justify-center rounded-full font-serif text-xl ${item.badge}`}
+                >
                   {String(i + 1).padStart(2, '0')}
                 </span>
-                <h3 className="mb-4 font-serif text-2xl font-semibold text-ink transition-colors group-hover:text-clay">
+                <h3
+                  className={`mb-4 font-serif text-2xl font-semibold text-ink transition-colors ${item.hover}`}
+                >
                   {item.title}
                 </h3>
                 <p className="text-base leading-relaxed text-ink/65">{item.description}</p>
-                <span className="mt-8 inline-block text-base font-semibold text-clay transition-transform group-hover:translate-x-1">
+                <span
+                  className={`mt-8 inline-block text-base font-semibold transition-transform group-hover:translate-x-1 ${item.link}`}
+                >
                   Explore →
                 </span>
               </Card>

@@ -12,7 +12,7 @@ const links = [
 export default function Nav() {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(
-    () => typeof window !== 'undefined' && window.scrollY > window.innerHeight - 80
+    () => typeof window !== 'undefined' && window.scrollY > window.innerHeight - 80,
   )
   const { pathname } = useLocation()
   const isBooks = pathname === '/books'
@@ -66,8 +66,10 @@ export default function Nav() {
 
           <Link
             to="/contact"
-            className={`rounded-full px-5 py-2 text-sm font-medium transition-transform hover:-translate-y-0.5 ${
-              overHero ? 'bg-cream text-ink' : 'bg-amber text-cream hover:shadow-lg hover:shadow-amber/30'
+            className={`rounded-full px-5 py-2 text-sm font-medium transition hover:-translate-y-0.5 ${
+              overHero
+                ? 'bg-cream text-ink'
+                : 'bg-terracotta text-cream hover:bg-terracotta-deep hover:shadow-lg hover:shadow-terracotta/30'
             }`}
           >
             Get in Touch

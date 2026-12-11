@@ -28,12 +28,12 @@ const services = [
     ],
     noteTitle: 'How it works',
     note: "We begin with an initial consultation to understand your goals, explore what you're looking for, and confirm whether this approach is a good fit for you. From there, we develop a tailored direction for our work together, with sessions available online or in person.",
-    badge: 'bg-gradient-to-br from-plum via-plum/85 to-sage text-cream shadow-lg shadow-plum/30',
-    glowA: 'bg-plum/15',
-    glowB: 'bg-sage/20',
-    ring: 'group-hover:border-plum/30',
-    dots: ['bg-plum text-cream', 'bg-sage text-cream'],
-    note_border: 'border-plum/15 bg-gradient-to-br from-plum/5 via-transparent to-sage/10',
+    badge: 'bg-gradient-to-br from-sienna via-sienna/90 to-clay text-cream shadow-lg shadow-sienna/30',
+    glowA: 'bg-sienna/15',
+    glowB: 'bg-clay/20',
+    ring: 'group-hover:border-sienna/30',
+    dots: ['bg-sienna text-cream', 'bg-clay text-cream'],
+    note_border: 'border-sienna/15 bg-gradient-to-br from-sienna/5 via-transparent to-clay/10',
   },
   {
     title: 'Talks & Workshops',
@@ -50,11 +50,11 @@ const services = [
       'Building healthier, more intentional ways of living and working',
     ],
     closing: true,
-    badge: 'bg-gradient-to-br from-clay via-amber/90 to-clay text-cream shadow-lg shadow-amber/30',
-    glowA: 'bg-clay/15',
-    glowB: 'bg-amber/15',
-    ring: 'group-hover:border-clay/30',
-    dots: ['bg-clay text-cream', 'bg-amber text-cream'],
+    badge: 'bg-gradient-to-br from-lagoon via-lagoon/90 to-plum text-cream shadow-lg shadow-lagoon/30',
+    glowA: 'bg-lagoon/15',
+    glowB: 'bg-plum/15',
+    ring: 'group-hover:border-lagoon/30',
+    dots: ['bg-lagoon text-cream', 'bg-plum text-cream'],
   },
 ]
 
@@ -104,8 +104,8 @@ export default function Psychology() {
 
       <section className="relative overflow-hidden px-6 pb-32 pt-24">
         <div className="pointer-events-none absolute inset-0">
-          <div className="absolute left-1/4 top-1/4 h-[28rem] w-[28rem] rounded-full bg-sage/10 blur-[150px]" />
-          <div className="absolute bottom-0 right-1/4 h-96 w-96 rounded-full bg-amber/10 blur-[150px]" />
+          <div className="absolute left-1/4 top-1/4 h-[28rem] w-[28rem] rounded-full bg-sienna/10 blur-[150px]" />
+          <div className="absolute bottom-0 right-1/4 h-96 w-96 rounded-full bg-lagoon/10 blur-[150px]" />
         </div>
 
         <div className="relative mx-auto max-w-6xl space-y-14">

@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
 
 const variants = {
-  primary: 'bg-amber text-cream hover:shadow-lg hover:shadow-amber/30',
+  primary:
+    'bg-terracotta text-cream hover:bg-terracotta-deep hover:shadow-lg hover:shadow-terracotta/30',
   accent: 'bg-clay text-ink hover:shadow-lg hover:shadow-clay/30',
   outline: 'border border-ink/15 text-ink hover:border-clay hover:text-clay',
 }
@@ -15,7 +16,7 @@ export default function Button({
   children,
   ...props
 }) {
-  const classes = `inline-block rounded-full px-7 py-3 text-sm font-medium transition-transform hover:-translate-y-0.5 ${variants[variant]} ${className}`
+  const classes = `inline-block rounded-full px-7 py-3 text-sm font-medium transition hover:-translate-y-0.5 ${variants[variant]} ${className}`
 
   if (to) {
     return (

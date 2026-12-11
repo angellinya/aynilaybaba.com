@@ -10,6 +10,12 @@
   --color-sage: #8c9686;
   --color-plum: #6c8599;
   --color-amber: #b8864b;
+  --color-terracotta: #9c5b43;
+  --color-terracotta-deep: #84492f;
+  --color-burnt: #c27a4a;
+  --color-mauve: #806b94;
+  --color-sienna: #c58971;
+  --color-lagoon: #71adc5;
 }
 
 @utility bg-radial-fade {
