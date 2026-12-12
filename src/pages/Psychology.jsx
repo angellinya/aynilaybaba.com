@@ -17,7 +17,6 @@ const services = [
     lead: 'One-on-one, psychology-informed sessions to help you understand yourself, navigate life transitions, and build a more intentional life.',
     paragraphs: [
       'Drawing on psychology, neuroscience, and evidence-based approaches such as Acceptance and Commitment Therapy (ACT), Cognitive Behavioural Therapy (CBT), and mindfulness, we explore the patterns, habits, and choices that shape your everyday life.',
-      "These are wellbeing sessions grounded in psychological science, not clinical psychotherapy. The exact scope of our work together, and whether it's the right fit, is always discussed and agreed upfront.",
     ],
     listTitle: 'What we can explore',
     listItems: [

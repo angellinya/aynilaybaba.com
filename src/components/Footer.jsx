@@ -26,7 +26,7 @@ export default function Footer() {
             </Link>
             <p className="mt-3 text-sm leading-relaxed text-ink/55">
               Psychologist, writer, and speaker, exploring what it means to be human through
-              psychology, neuroscience, and storytelling. Based in Amsterdam.
+              psychology, neuroscience, and storytelling.
             </p>
           </div>
 

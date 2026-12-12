@@ -1,5 +1,6 @@
 import Seo from '../components/Seo'
 import ClosingCta from '../components/ClosingCta'
+import StoryCarousel from '../components/StoryCarousel'
 import aynilSecondary from '../assets/images/idefix2.webp'
 
 const credentials = [
@@ -21,7 +22,16 @@ const sections = [
   {
     title: "Questions I Can't Stop Asking",
     paragraphs: [
-      "I don't have a lab, a research post, or a tidy answer to any of this, just a psychologist's stubborn interest in the questions that keep nagging at me: What is the mind? How does it affect the body, and how does the body affect it right back? Is the soul the thing noticing all of it? What actually makes healing happen? And what's the best way to bring technology and mental health together without losing the human part?",
+      "I don't have a lab, a research post, or a tidy answer to any of this, just a psychologist's stubborn interest in the questions that keep nagging at me:",
+      {
+        list: [
+          'What is the mind?',
+          'How does it affect the body, and how does the body affect it right back?',
+          'Is the soul the thing noticing all of it?',
+          'What actually makes healing happen?',
+          "And what's the best way to bring technology and mental health together without losing the human part?",
+        ],
+      },
       "I read about these the way other people read true crime: compulsively, and slightly too late at night. If you want the unfiltered version of my brain, that's what my social media is for.",
     ],
   },
@@ -42,88 +52,68 @@ const sections = [
   },
 ]
 
-function Kicker({ children, className = '' }) {
-  return (
-    <p
-      className={`flex items-center gap-4 text-xs font-medium uppercase tracking-[0.3em] text-terracotta ${className}`}
-    >
-      <span className="h-px w-10 bg-terracotta/50" />
-      {children}
-    </p>
-  )
-}
-
 export default function About() {
   return (
     <>
       <Seo
         title="About | Aynil Aybaba"
-        description="Aynil Aybaba is a psychologist, writer, and speaker based in Amsterdam, working across psychology, neuroscience, and a debut fantasy novel, The Rise of Chaos."
+        description="Aynil Aybaba is a psychologist, writer, and speaker working across psychology, neuroscience, and a debut fantasy novel, The Rise of Chaos."
       />
 
-      <section className="px-4 pb-20 pt-36 sm:px-6">
-        <div className="mx-auto grid max-w-3xl gap-10 rounded-[2rem] bg-sand p-8 sm:p-12 lg:p-16">
-          <div className="space-y-5 text-ink/70">
-            <Kicker>About</Kicker>
-            <h1 className="pt-2 font-serif text-2xl text-ink">Hello there,</h1>
-            <p className="leading-relaxed">
-              I spend most of my week helping people figure out why they keep doing the thing that
-              isn't working. Then I go home and invent people who do the same thing, except with
-              magic and significantly higher stakes.
+      <section className="relative isolate overflow-hidden px-6 pb-24 pt-24 sm:pt-32 lg:pb-32">
+        <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+          <div className="absolute -left-40 top-10 h-[28rem] w-[28rem] rounded-full bg-clay/15 blur-[130px]" />
+          <div className="absolute -right-20 bottom-0 h-96 w-96 rounded-full bg-sienna/10 blur-[130px]" />
+        </div>
+
+        <div className="mx-auto grid max-w-6xl items-start gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
+          <div className="animate-fade-up grid max-w-xl gap-10">
+            <div className="space-y-5 text-ink/70">
+              <h1 className="-mt-1 pb-4 font-serif text-2xl leading-none text-terracotta">
+                Hello there,
+              </h1>
+              <p className="leading-relaxed">
+                I spend most of my week helping people figure out why they keep doing the thing that
+                isn't working. Then I go home and invent people who do the same thing, except with
+                magic and significantly higher stakes.
+              </p>
+              <p className="leading-relaxed">Both jobs run on the same instinct, if I'm honest.</p>
+              <p className="leading-relaxed">
+                I'm a psychologist, BSc (Hons) in Psychology, MSc in Applied Neuroscience from
+                King's College London, trained in ACT, CBT, and mindfulness, which mostly means I've
+                spent years learning that "just think positive" is not, in fact, a treatment plan. I
+                was also a national public speaking champion and world finalist, which explains a
+                lot about how I ended up on stages talking about the brain to rooms full of
+                strangers. And somewhere in the gaps, I wrote a YA fantasy novel. It's now in the
+                revision stage, which is mostly me arguing with my past self. More on that soon.
+              </p>
+              <p className="leading-relaxed">
+                Probably on a horse, or about to be, when I'm not doing any of the above.
+              </p>
+              <p className="pt-4 font-serif text-2xl text-ink">— Aynil</p>
+            </div>
+
+            <p className="border-t border-terracotta/20 pt-6 text-sm text-ink/50">
+              {credentials.join(' · ')}
             </p>
-            <p className="leading-relaxed">Both jobs run on the same instinct, if I'm honest.</p>
-            <p className="leading-relaxed">
-              I'm a psychologist, BSc (Hons) in Psychology, MSc in Applied Neuroscience from King's
-              College London, trained in ACT, CBT, and mindfulness, which mostly means I've spent
-              years learning that "just think positive" is not, in fact, a treatment plan. I was
-              also a national public speaking champion and world finalist, which explains a lot
-              about how I ended up on stages talking about the brain to rooms full of strangers. And
-              somewhere in the gaps, I wrote a YA fantasy novel. It's now in the revision stage,
-              which is mostly me arguing with my past self. More on that soon.
-            </p>
-            <p className="leading-relaxed">
-              Based in Amsterdam. Probably on a horse, or about to be, when I'm not doing any of the
-              above.
-            </p>
-            <p className="pt-4 font-serif text-2xl text-ink">— Aynil</p>
           </div>
 
-          <p className="border-t border-terracotta/20 pt-6 text-sm text-ink/50">
-            {credentials.join(' · ')}
-          </p>
+          <figure className="animate-fade-up mx-auto w-full max-w-sm lg:max-w-md">
+            <div className="aspect-[4/5] overflow-hidden rounded-3xl shadow-2xl shadow-ink/10">
+              <img
+                src={aynilSecondary}
+                alt="Aynil Aybaba with a horse"
+                className="h-full w-full object-cover object-[52%_center]"
+              />
+            </div>
+            <figcaption className="mt-6 font-serif text-lg leading-snug text-ink/70">
+              "Turns out most growth looks suspiciously like standing still and refusing to bolt."
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      <div className="sm:px-6">
-        <div className="relative h-[55vh] min-h-[380px] w-full overflow-hidden sm:mx-auto sm:h-auto sm:max-w-5xl sm:aspect-[16/9] sm:rounded-[2rem]">
-          <img
-            src={aynilSecondary}
-            alt="Aynil Aybaba"
-            className="h-full w-full origin-left scale-[1.3] object-cover"
-          />
-          <div className="pointer-events-none absolute inset-0 bg-ink/10" />
-          <div className="absolute inset-0 flex items-start justify-start px-6 pt-6 sm:px-16 sm:pt-16">
-            <blockquote className="max-w-xs rounded-[1.5rem] bg-shell/95 p-6 font-serif text-xl leading-snug text-ink shadow-lg shadow-ink/5 backdrop-blur-sm sm:max-w-sm sm:p-8 sm:text-2xl">
-              "Turns out most growth looks suspiciously like standing still and refusing to bolt."
-            </blockquote>
-          </div>
-        </div>
-      </div>
-
-      <div className="mx-auto max-w-3xl px-6 py-28 sm:py-32">
-        {sections.map((section, i) => (
-          <div key={section.title} className={i > 0 ? 'mt-24 border-t border-clay/25 pt-24' : ''}>
-            <h2 className="mb-6 font-serif text-2xl font-medium text-ink sm:text-3xl">
-              {section.title}
-            </h2>
-            <div className="space-y-4 leading-relaxed text-ink/65">
-              {section.paragraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-            </div>
-          </div>
-        ))}
-      </div>
+      <StoryCarousel slides={sections} />
 
       <ClosingCta
         title="Say hello."

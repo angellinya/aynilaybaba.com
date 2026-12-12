@@ -3,6 +3,7 @@
 @theme {
   --font-serif: 'Playfair Display', serif;
   --font-sans: 'Inter', sans-serif;
+  --font-display: 'Cormorant Garamond', serif;
 
   --color-ink: #2e2620;
   --color-cream: #faf7f2;
@@ -22,6 +23,13 @@
   --color-lavender: #b5b1d8;
   --color-sky: #abb7f2;
   --color-butter: #f2e6ab;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 @utility bg-radial-fade {

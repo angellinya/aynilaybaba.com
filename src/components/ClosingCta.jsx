@@ -10,7 +10,7 @@ export default function ClosingCta({ kicker = "Let's talk", title, text, action,
         <h2 className="mt-6 font-serif text-4xl font-medium leading-tight text-ink sm:text-5xl">
           {title}
         </h2>
-        <p className="mx-auto mt-6 max-w-md leading-relaxed text-ink/60">{text}</p>
+        <p className="mx-auto mt-6 max-w-md leading-relaxed text-ink/70">{text}</p>
         <div className="mt-12 flex flex-wrap items-center justify-center gap-x-10 gap-y-5">
           <Button to={action.to} href={action.href} variant="primary">
             {action.label}

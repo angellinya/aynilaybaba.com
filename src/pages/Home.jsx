@@ -59,7 +59,7 @@ export default function Home() {
     <>
       <Seo
         title="Aynil Aybaba | Psychologist, Writer & Speaker"
-        description="Amsterdam-based psychologist, writer, and speaker working at the intersection of psychology, neuroscience, and storytelling."
+        description="Psychologist, writer, and speaker working at the intersection of psychology, neuroscience, and storytelling."
       />
       <Hero />
 
